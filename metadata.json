@@ -1,0 +1,6 @@
+{
+  "name": "Al_Jabal.FX",
+  "description": "مولّد برومبتات التداول الاحترافي بالذكاء الاصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
